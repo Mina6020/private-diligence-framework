@@ -23,3 +23,13 @@ A software business reports $5m annual recurring revenue and seeks funding. Befo
 
 ## Output
 Use the checklist to record source dates, confirmed facts, hypotheses and unresolved questions. The framework cannot establish fair value without financial and transaction evidence.
+
+## Research interpretation
+
+**Working view.** Missing evidence should lead to a documented defer decision rather than an unsupported valuation.
+
+**Evidence and calculation.** The fictional checklist has two verified items and three pending items. Revenue contracts alone do not establish retention or ownership rights.
+
+**Counterargument.** A checklist count is not a probability of success and treats items as equally important.
+
+**Decision and monitoring.** Advance only after reviewing cohort retention, gross margin and the fully diluted ownership terms.
