@@ -1,5 +1,14 @@
 # Private company diligence framework
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional screening example in analysis.py. Counts summarize evidence gaps and do not establish fair value.
+
+[Calculation code](analysis.py)
+
+
 A reusable screening framework for growth company research. The worked example is fictional.
 
 ## Example decision
